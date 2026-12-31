@@ -4,6 +4,8 @@
 
 <p align="center"><img src="assets/previews/preview-1.png" width="820" alt="3D stadium at night, seen from above"></p>
 
+**[Live demo](https://yoticket-sepia.vercel.app)**
+
 ## Features
 
 - 3D stadium with 84 sections on three tiers, each seat with its own price and availability
